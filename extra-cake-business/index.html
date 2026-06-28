@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Layers Bakery - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Sweet <span>Layers</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" type="button"><span aria-hidden="true">&#9776;</span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Fresh Baked with Love</h1>
+      <p>Handcrafted cakes, pastries, and treats made from the finest ingredients. Every bite tells a story.</p>
+      <a href="products.html" class="btn">Browse Our Products</a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title">Why Choose Us</h2>
+      <span class="section-accent"></span>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Fresh Ingredients</h3>
+          <p>We use only locally sourced, organic ingredients for all our baked goods.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Custom Orders</h3>
+          <p>Birthday, wedding, or corporate — we bring your vision to life.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Expert Training</h3>
+          <p>Learn professional baking and cake decorating from our skilled pastry chefs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-img-wrap">
+          <img src="https://picsum.photos/seed/bakery-shop/600/400" alt="Our Bakery" width="600" height="400">
+        </div>
+        <div class="about-text">
+          <h2>Welcome to Sweet Layers</h2>
+          <p>Sweet Layers Bakery was founded in 2020 with a simple mission: to bring joy to every occasion through the art of baking.</p>
+          <p>What started as a small home kitchen has grown into a full-service bakery and training centre, serving the community with passion and creativity.</p>
+          <a href="about.html" class="btn">Learn Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">Sweet <span>Layers</span></div>
+    <div class="footer-links">
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="training.html">Training</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Sweet Layers Bakery. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navMenu').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

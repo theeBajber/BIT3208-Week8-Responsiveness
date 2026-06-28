@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #081c30 0%, #0f3b4a 50%, #1a5c6b 100%);
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+@keyframes card-in {
+    from {
+        opacity: 0;
+        transform: translateY(24px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.profile-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    max-width: 500px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.3s ease;
+    animation: card-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@supports not (backdrop-filter: blur()) {
+    .profile-card {
+        background: rgba(255, 255, 255, 0.92);
+        border: none;
+    }
+}
+
+.profile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2.5rem 2rem 1.5rem;
+    background: rgba(255, 255, 255, 0.08);
+    position: relative;
+}
+
+.profile-img-wrap {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.profile-img-wrap::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.05));
+    z-index: -1;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgba(255, 255, 255, 0.7);
+    display: block;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    transition:
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.profile-img:hover {
+    border-color: #fff;
+    transform: scale(1.04);
+}
+
+.profile-name {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #fff;
+    text-align: center;
+    letter-spacing: -0.02em;
+}
+
+.profile-role {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    margin-top: 0.25rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.profile-body {
+    padding: 1.5rem 2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.about h2,
+.contact h2 {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 0.5rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.25);
+    padding-bottom: 0.3rem;
+}
+
+.about p {
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.7;
+    overflow-wrap: break-word;
+}
+
+.contact ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact li {
+    padding: 0.4rem 0;
+    color: rgba(255, 255, 255, 0.85);
+    word-break: break-word;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+.contact-label {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    flex-shrink: 0;
+}
+
+.contact li a {
+    color: #7dd3fc;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.contact li a:hover,
+.contact li a:focus-visible {
+    color: #bae6fd;
+    text-decoration: underline;
+    outline: none;
+}
+
+.contact li a:focus-visible {
+    outline: 2px solid #7dd3fc;
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+.contact li a::after {
+    content: " ↗";
+    font-size: 0.75em;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+.contact li a[href^="tel:"]::after {
+    content: "";
+}
+
+.contact li a[href^="mailto:"]::after {
+    content: "";
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 0;
+        align-items: flex-start;
+    }
+
+    .profile-card {
+        max-width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+        border-left: none;
+        border-right: none;
+    }
+
+    .profile-header {
+        padding: 1.5rem 1rem 1rem;
+    }
+
+    .profile-img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profile-img:hover {
+        border-color: #fff;
+    }
+
+    .profile-name {
+        font-size: 1.4rem;
+    }
+
+    .profile-body {
+        padding: 1rem 1.25rem 1.5rem;
+    }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Layers Bakery - About Us</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Sweet <span>Layers</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" type="button"><span aria-hidden="true">&#9776;</span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="about-section">
+    <div class="container">
+      <h2 class="section-title">About Us</h2>
+      <span class="section-accent"></span>
+      <div class="about-content">
+        <div class="about-img-wrap">
+          <img src="https://picsum.photos/seed/our-team/600/400" alt="Our Team" width="600" height="400">
+        </div>
+        <div class="about-text">
+          <h2>Our Story</h2>
+          <p>Sweet Layers Bakery began as a dream in a small kitchen. Founder Jane Mwangi, a trained pastry chef with over a decade of experience, wanted to create a space where quality ingredients and artistic flair come together.</p>
+          <p>Today we are a team of 12 passionate bakers, decorators, and trainers dedicated to making every cake a masterpiece. We believe in the power of home-baked goodness and the joy it brings to people's lives.</p>
+          <p>We also offer professional training programs for aspiring bakers who want to turn their passion into a career.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title">Our Values</h2>
+      <span class="section-accent"></span>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Quality First</h3>
+          <p>Every ingredient is carefully selected for freshness and flavour.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Creativity</h3>
+          <p>We push boundaries with unique designs and flavour combinations.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Community</h3>
+          <p>We source locally and give back to the neighbourhood that supports us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">Sweet <span>Layers</span></div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="training.html">Training</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Sweet Layers Bakery. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navMenu').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

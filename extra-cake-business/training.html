@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Layers Bakery - Training</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Sweet <span>Layers</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" type="button"><span aria-hidden="true">&#9776;</span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="training.html" class="active">Training</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="training-page">
+    <div class="container">
+      <h2 class="section-title">Training Services</h2>
+      <span class="section-accent"></span>
+      <p style="text-align: center; color: #7a5a4a; margin-bottom: 2rem;">
+        Whether you are a complete beginner or a seasoned home baker, our courses are designed to elevate your skills.
+      </p>
+      <div class="training-grid">
+        <div class="training-card">
+          <h3>Baking Fundamentals</h3>
+          <p>Learn the science behind perfect cakes, cookies, and pastries. Hands-on with expert guidance.</p>
+          <p class="duration">4 weeks | $250</p>
+        </div>
+        <div class="training-card">
+          <h3>Cake Decorating 101</h3>
+          <p>Master buttercream piping, fondant covering, and basic sugar flowers.</p>
+          <p class="duration">3 weeks | $200</p>
+        </div>
+        <div class="training-card">
+          <h3>Advanced Sugar Art</h3>
+          <p>Create intricate sugar flowers, lacework, and tiered cake assembly.</p>
+          <p class="duration">6 weeks | $450</p>
+        </div>
+        <div class="training-card">
+          <h3>Wedding Cake Workshop</h3>
+          <p>Design and construct a multi-tier wedding cake from scratch.</p>
+          <p class="duration">Weekend intensive | $300</p>
+        </div>
+        <div class="training-card">
+          <h3>Bread Baking</h3>
+          <p>Sourdough, brioche, and artisan bread techniques for the home baker.</p>
+          <p class="duration">3 weeks | $220</p>
+        </div>
+        <div class="training-card">
+          <h3>Kids Baking Camp</h3>
+          <p>Fun, safe baking classes for ages 8–14. Cupcakes, cookies, and more!</p>
+          <p class="duration">1 week | $120</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="container" style="text-align: center;">
+      <h2 class="section-title">Ready to Start?</h2>
+      <span class="section-accent"></span>
+      <p style="color: #7a5a4a; margin-bottom: 1.5rem;">All materials and ingredients are provided. Small class sizes ensure personal attention.</p>
+      <a href="contact.html" class="btn">Enquire Now</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">Sweet <span>Layers</span></div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Sweet Layers Bakery. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navMenu').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

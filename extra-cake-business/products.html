@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Layers Bakery - Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Sweet <span>Layers</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" type="button"><span aria-hidden="true">&#9776;</span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="products-page">
+    <div class="container">
+      <h2 class="section-title">Our Products</h2>
+      <span class="section-accent"></span>
+      <div class="product-grid">
+        <div class="product-item">
+          <img src="https://picsum.photos/seed/chocolate-cake/600/400" alt="Chocolate Cake" width="600" height="400" loading="lazy">
+          <div class="product-info">
+            <h3>Chocolate Indulgence</h3>
+            <p>Rich Belgian chocolate cake with ganache filling and chocolate buttercream.</p>
+            <span class="price">$45.00</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="https://picsum.photos/seed/vanilla-cake/600/400" alt="Vanilla Cake" width="600" height="400" loading="lazy">
+          <div class="product-info">
+            <h3>Classic Vanilla</h3>
+            <p>Light and fluffy vanilla sponge layered with fresh cream and berries.</p>
+            <span class="price">$40.00</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="https://picsum.photos/seed/cupcakes/600/400" alt="Cupcakes" width="600" height="400" loading="lazy">
+          <div class="product-info">
+            <h3>Artisan Cupcakes</h3>
+            <p>Assorted flavours with hand-piped buttercream frosting. Box of 6.</p>
+            <span class="price">$18.00</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="https://picsum.photos/seed/croissant/600/400" alt="Croissant" width="600" height="400" loading="lazy">
+          <div class="product-info">
+            <h3>Butter Croissants</h3>
+            <p>Flaky, golden French-style croissants baked fresh every morning.</p>
+            <span class="price">$3.50</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="https://picsum.photos/seed/cookies/600/400" alt="Cookies" width="600" height="400" loading="lazy">
+          <div class="product-info">
+            <h3>Chunk Cookies</h3>
+            <p>Soft-baked cookies loaded with dark chocolate chunks and sea salt.</p>
+            <span class="price">$2.50</span>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="https://picsum.photos/seed/wedding-cake/600/400" alt="Wedding Cake" width="600" height="400" loading="lazy">
+          <div class="product-info">
+            <h3>Custom Wedding Cakes</h3>
+            <p>Elegant multi-tier designs tailored to your theme. Price varies.</p>
+            <span class="price">Inquire</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">Sweet <span>Layers</span></div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="training.html">Training</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Sweet Layers Bakery. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navMenu').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
